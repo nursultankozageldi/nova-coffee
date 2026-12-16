@@ -258,3 +258,124 @@ min-width: 200px;
 color: #e8bd8c;
 margin-bottom: 15px;
 }
+/* Сайттың пайда болу анимациясы */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero {
+    animation: fadeIn 1s ease;
+}
+
+.card {
+    animation: fadeIn 1s ease;
+    transition: transform 0.3s ease;
+}
+
+/* Карточканы басқанда емес, үстіне апарғанда қозғалады */
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* Батырма анимациясы */
+button {
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+nav a {
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #e8bd8c;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 2px;
+    background: #e8bd8c;
+    transition: width 0.3s ease;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+.reviews {
+    padding: 70px 8%;
+    text-align: center;
+    background: #18120e;
+}
+
+.reviews h2 {
+    color: #e8bd8c;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.review-cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.review {
+    background: #292019;
+    padding: 30px;
+    border-radius: 15px;
+    width: 250px;
+    transition: 0.3s;
+}
+
+.review:hover {
+    transform: translateY(-8px);
+}
+
+.stars {
+    color: #e8bd8c;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.review p {
+    color: #ccc;
+    margin-bottom: 20px;
+}
+
+.review h3 {
+    color: #e8bd8c;
+}
+.social {
+    margin-top: 25px;
+}
+
+.social a {
+    display: inline-block;
+    padding: 12px 30px;
+    background: #e8bd8c;
+    color: #211a15;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.social a:hover {
+    background: #fff;
+    transform: scale(1.05);
+}
