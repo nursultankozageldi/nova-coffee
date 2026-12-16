@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOVA COFFEE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h2>NOVA COFFEE</h2>
+    <nav>
+        <a href="#home">Басты бет</a>
+        <a href="#menu">Мәзір</a>
+        <a href="#about">Біз туралы</a>
+    </nav>
+</header>
+<section id="home" class="hero">
+    <h1>Кофеден басталатын<br>жақсы күн</h1>
+    <p>Әр шыныаяқта ерекше дәм мен көңіл күй.</p>
+    <a href="#menu" class="button">Мәзірді көру</a>
+</section>
+<section id="menu" class="menu">
+    <h2>Біздің мәзір</h2>
+<div class="cards">
+<div class="card">
+    <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=500" alt="Капучино">
+    <h3>Капучино</h3>
+    <p>Классикалық сүтті кофе</p>
+    <b>1200 ₸</b>
+    <button onclick="orderCoffee('Капучино', 1200)">Тапсырыс беру</button>
+</div>
+<div class="card">
+    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500" alt="Латте">
+    <h3>Латте</h3>
+    <p>Жұмсақ әрі хош иісті кофе</p>
+    <b>1400 ₸</b>
+    <button onclick="orderCoffee('Латте', 1400)">Тапсырыс беру</button>
+</div>
+<div class="card">
+    <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=500" alt="Американо">
+    <h3>Американо</h3>
+    <p>Классикалық қара кофе</p>
+    <b>1000 ₸</b>
+    <button onclick="orderCoffee('Американо', 1000)">Тапсырыс беру</button>
+</div>
+</div>
+</section>
+<section class="info">
+    <h2>Біз туралы</h2>
+    <p>NOVA COFFEE — сапалы кофе мен жайлы атмосфераның мекені.</p>
+<div class="info-box">
+    <div>
+        <h3>📍 Мекенжай</h3>
+        <p>Астана қаласы
+        </p>
+    </div>
+    <div>
+        <h3>🕒 Жұмыс уақыты</h3>
+        <p>Күн сайын: 09:00 – 23:00</p>
+    </div>
+    <div>
+        <h3>📱 Бізбен Байланыс</h3>
+        <p>WhatsApp номер арқылы хабарласыңыз:
+            +7 778 526 1939 ;
+            +7 707 036 0708
+        </p>
+    </div>
+</div>
+</section>
+<footer id="about">
+    <h2>NOVA COFFEE</h2>
+    <p>Біз сізді күн сайын күтеміз!</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
