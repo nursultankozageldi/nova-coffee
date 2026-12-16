@@ -379,3 +379,46 @@ nav a:hover::after {
     background: #fff;
     transform: scale(1.05);
 }
+.cart {
+    padding: 60px 8%;
+    text-align: center;
+    background: #211a15;
+    color: white;
+}
+
+.cart h2 {
+    color: #e8bd8c;
+    margin-bottom: 25px;
+}
+
+.cart p {
+    margin: 15px;
+}
+
+.cart h3 {
+    color: #e8bd8c;
+    margin: 25px;
+}
+.cart-item {
+    background: #292019;
+    padding: 20px;
+    margin: 15px auto;
+    border-radius: 12px;
+    max-width: 400px;
+}
+
+.cart-item button {
+    padding: 8px 15px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.cart-item span {
+    font-size: 20px;
+    margin: 10px;
+    color: #e8bd8c;
+}
+
+.cart-item h3 {
+    color: #e8bd8c;
+} 

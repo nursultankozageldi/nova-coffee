@@ -28,21 +28,27 @@
     <h3>Капучино</h3>
     <p>Классикалық сүтті кофе</p>
     <b>1200 ₸</b>
-    <button onclick="orderCoffee('Капучино', 1200)">Тапсырыс беру</button>
+    <button onclick="addToCart('Капучино', 1200)">
+    Себетке қосу
+</button>
 </div>
 <div class="card">
     <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500" alt="Латте">
     <h3>Латте</h3>
     <p>Жұмсақ әрі хош иісті кофе</p>
     <b>1400 ₸</b>
-    <button onclick="orderCoffee('Латте', 1400)">Тапсырыс беру</button>
+    <button onclick="addToCart('Латте', 1400)">
+    Себетке қосу
+</button>
 </div>
 <div class="card">
     <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=500" alt="Американо">
     <h3>Американо</h3>
     <p>Классикалық қара кофе</p>
     <b>1000 ₸</b>
-    <button onclick="orderCoffee('Американо', 1000)">Тапсырыс беру</button>
+    <button onclick="addToCart('Американо', 1000)">
+    Себетке қосу
+</button>
 </div>
 </div>
 </section>
@@ -62,7 +68,7 @@
     <div>
         <h3>📱 Бізбен Байланыс</h3>
         <p>WhatsApp номер арқылы хабарласыңыз:
-            +7 778 526 1939 ;
+            +7 778 526 1939 ; 
             +7 707 036 0708
         </p>
     </div>
@@ -96,6 +102,17 @@
         instagram
     </a>
 </div>
+<section class="cart">
+    <h2>🛒 Себет</h2>
+
+    <div id="cart-items">
+        Себет әзірге бос
+    </div>
+
+    <h3>Жалпы: <span id="total">0</span> ₸</h3>
+
+    <button onclick="checkout()">Тапсырыс беру</button>
+</section>
 <footer id="about">
     <h2>NOVA COFFEE</h2>
     <p>Біз сізді күн сайын күтеміз!</p>
